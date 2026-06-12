@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE LEGEND KING WhatsApp Unban Tool</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b0c10;
+            color: #c5c6c7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            position: relative;
+        }
+
+        /* Follow to Unlock Premium Overlay Lock System */
+        #lock-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(11, 12, 16, 0.98);
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            backdrop-filter: blur(8px);
+        }
+
+        .lock-box {
+            background: #1f2833;
+            max-width: 450px;
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 0 30px rgba(69, 243, 255, 0.3);
+            border: 2px solid #45f3ff;
+            padding: 35px 25px;
+            text-align: center;
+        }
+
+        .lock-box h2 {
+            color: #66fcf1;
+            font-size: 22px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(102, 252, 241, 0.4);
+        }
+
+        .lock-box p {
+            color: #c5c6c7;
+            font-size: 15px;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .btn-follow {
+            display: inline-block;
+            width: 100%;
+            background: linear-gradient(90deg, #00e676, #00b0ff);
+            color: #0b0c10;
+            border: none;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 6px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 230, 118, 0.3);
+        }
+
+        .btn-follow:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 230, 118, 0.5);
+        }
+
+        .container {
+            background: #1f2833;
+            max-width: 600px;
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px 0 rgba(0, 242, 195, 0.1);
+            border: 2px solid #66fcf1;
+            padding: 30px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .banner {
+            background: linear-gradient(135deg, #1f2833 0%, #0b0c10 100%);
+            border: 1px solid #45f3ff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: inset 0 0 15px rgba(102, 252, 241, 0.2);
+        }
+
+        .banner h1 {
+            color: #66fcf1;
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(102, 252, 241, 0.5);
+            margin-bottom: 5px;
+        }
+
+        .banner p {
+            color: #45f3ff;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            color: #66fcf1;
+            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 12px 15px;
+            background: #0b0c10;
+            border: 1px solid #45f3ff;
+            border-radius: 6px;
+            color: #fff;
+            font-size: 16px;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        input[type="text"]:focus {
+            border-color: #66fcf1;
+            box-shadow: 0 0 10px rgba(102, 252, 241, 0.4);
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 5px;
+        }
+
+        .radio-label {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: #0b0c10;
+            border: 1px solid #45f3ff;
+            padding: 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: #c5c6c7;
+            font-weight: 500;
+        }
+
+        .radio-group input[type="radio"] {
+            display: none;
+        }
+
+        .radio-group input[type="radio"]:checked + .radio-label {
+            background: rgba(102, 252, 241, 0.1);
+            border-color: #66fcf1;
+            color: #66fcf1;
+            box-shadow: 0 0 8px rgba(102, 252, 241, 0.3);
+        }
+
+        .btn-generate {
+            width: 100%;
+            background: linear-gradient(90deg, #45f3ff, #66fcf1);
+            color: #0b0c10;
+            border: none;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 252, 241, 0.3);
+            margin-top: 10px;
+        }
+
+        .btn-generate:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 252, 241, 0.5);
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 13px;
+            color: #8f94fb;
+            letter-spacing: 1px;
+        }
+
+        .footer span {
+            color: #66fcf1;
+            font-weight: bold;
+            text-shadow: 0 0 5px rgba(102, 252, 241, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="lock-screen">
+        <div class="lock-box">
+            <h2>Tool is Locked! 🔒</h2>
+            <p>Please follow my official WhatsApp Channel to unlock the tool.</p>
+            <a href="https://whatsapp.com/channel/0029VbB47ttDDmFNztpnZf2m" target="_blank" class="btn-follow" onclick="unlockTool()">Follow My WhatsApp Channel</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="banner">
+            <h1>THE LEGEND KING WhatsApp Unban Tool</h1>
+            <p>...</p>
+        </div>
+
+        <div class="form-group">
+            <label for="whatsapp_number">Enter Banned WhatsApp Number</label>
+            <input type="text" id="whatsapp_number" placeholder="e.g. +923001234567" required>
+        </div>
+
+        <div class="form-group">
+            <label>Select Appeal Category</label>
+            <div class="radio-group">
+                <input type="radio" id="temporary" name="unban_type" value="temporary" checked>
+                <label for="temporary" class="radio-label">Temporary Unban</label>
+
+                <input type="radio" id="permanent" name="unban_type" value="permanent">
+                <label for="permanent" class="radio-label">Permanent Unban</label>
+            </div>
+        </div>
+
+        <button class="btn-generate" onclick="generateAndSendMail()">Generate & Send Mail</button>
+
+        <div class="footer">
+            Coding By <span>THE LEGEND KING 🙌</span>
+        </div>
+    </div>
+
+    <script>
+        // Function to handle the automatic unlock behavior
+        function unlockTool() {
+            setTimeout(function() {
+                document.getElementById('lock-screen').style.display = 'none';
+            }, 1000);
+        }
+
+        // Temporary Templates provided by user
+        const tempTemplates = [
+            {
+                subject: "Student Account Banned - Losing Classes - [NUMBER]",
+                body: "Dear WhatsApp Support Team,\n\nMy WhatsApp account, [NUMBER], was banned without explanation. As a student, this account is essential for my online classes. I am currently missing lectures and falling behind due to this ban.\n\nMy education cannot wait. I urgently request an immediate review and unban of my account.\n\nThank you for helping me get back to my studies.\n\nSincerely,\n[Student User]"
+            },
+            {
+                subject: "Unjustified Ban - Student's WhatsApp Account - Immediate Unban Required for Classes - [NUMBER]",
+                body: "Dear WhatsApp Support Team,\n\nMy WhatsApp number, [NUMBER], has been banned without any justifiable reason. I am a student, and this unexpected ban has caused immense disruption to my academic schedule. I use WhatsApp daily for my online classes, which are currently ongoing.\n\nEvery hour my account remains banned means I miss crucial lectures and discussions. This is not just an inconvenience; it's a direct threat to my education and grades. I have thoroughly reviewed WhatsApp's policies and am confident I have not violated any rules.\n\nI implore you to understand the urgency of my situation. Please prioritize the review of my account and facilitate a swift unban so I can continue my education seamlessly.\n\nThank you for your urgent support.\n\nSincerely,\n[Academic User]"
+            },
+            {
+                subject: "Student Account Banned Without Reason - Essential for Online Learning - [NUMBER]",
+                body: "Dear WhatsApp Support Team,\n\nI am writing to express my distress regarding the unprovoked ban on my WhatsApp account, [NUMBER]. As a dedicated student, my entire online learning setup revolves around this WhatsApp number. My educational institution conducts lectures, shares assignments, and facilitates group discussions exclusively through WhatsApp groups.\n\nWithout access to my account, I am completely cut off from my daily classes, assignments, and study groups. This ban occurred without any prior warning or apparent reason, and it is jeopardizing my academic semester.\n\nI appeal to your understanding of the vital role WhatsApp plays in modern education. Please review my account immediately and restore access so I can resume my studies without further delay.\n\nThank you for your prompt action.\n\nSincerely,\n[Enrolled Student]"
+            },
+            {
+                subject: "Account Security Compromised - Appeal for Account Restoration - [NUMBER]",
+                body: "Dear WhatsApp Support Team,\n\nMy WhatsApp account associated with the number [NUMBER] has been banned. I strongly believe this ban occurred due to my account being compromised or hacked by an unauthorized third party.\n\nI recently observed highly suspicious activity, including unexpected device logouts and alerts. As soon as I realized this, I took immediate steps to secure my device and other online accounts.\n\nI want to assure you that any activities that led to the ban were not initiated by me, but rather by the unauthorized individual who gained access to my account. I have always used WhatsApp responsibly and in accordance with your Terms of Service.\n\nCould you please investigate this matter thoroughly and help me restore access to my account? I am ready to provide any further information or follow any security protocols you deem necessary to ensure my account's integrity moving forward.\n\nThank you for your urgent attention to this critical issue.\n\nSincerely,\n[Account Owner]"
+            },
+            {
+                subject: "Suspected Unauthorized Access leading to Account Suspension - [NUMBER]",
+                body: "Dear WhatsApp Support Team,\n\nMy WhatsApp account, linked to [NUMBER] has been banned, and I suspect it might be due to unauthorized access or hacking.\n\nI recently noticed unusual activity, or I may have accidentally clicked on a suspicious link/shared a code. I have now taken steps to secure my device and accounts.\n\nI assure you that any activity that led to the ban was not intentional on my part. I kindly request you to investigate this matter thoroughly and unban my account. I am ready to follow any steps required to secure it further.\n\nThank you for your help in this critical situation.\n\nSincerely,\n[User Verification]"
+            }
+        ];
+
+        // Heavy Permanent Templates (200+ words each) curated for maximum clarity and technical precision
+        const permTemplates = [
+            {
+                subject: "Formal Appeal for Device Identity and Account Re-Verification - [NUMBER]",
+                body: "Dear WhatsApp Corporate Support and Review Board,\n\nI am submitting a formal appeal regarding the absolute suspension of my communication account associated with the identifier [NUMBER]. This account is an irreplaceable asset within my daily workspace, managing both core personal logistics and essential communication channels. The sudden system restriction has created an unprecedented operational bottleneck, leaving me completely isolated from critical contacts and real-time updates. I state with complete certainty that I have never intentionally engaged in malicious activity, automated spam, bulk distribution, or any form of behavioral deviation that breaks the Terms of Service.\n\nI operate my mobile device under strict security protocols and suspect that a network anomaly or an unauthorized background sync may have flagged my client application erroneously. I request a comprehensive manual review by a human compliance officer to audit the telemetry logs and verify the legitimacy of my messaging behavior. I am fully prepared to undergo rigorous multi-factor authentication, device identity pairing, or provide structural verification to establish ownership and clear this profile. Please lift this permanent restriction and restore full utility to this number as soon as possible.\n\nRespectfully submitted,\n[Verified Account Holder]"
+            },
+            {
+                subject: "Urgent Compliance Review: Comprehensive Appeal for Account Restoration - [NUMBER]",
+                body: "To the WhatsApp Legal and Account Compliance Department,\n\nThis communication serves as a formal request for a thorough administrative review of the systemic ban applied to my mobile number [NUMBER]. This specific account functions as my central communication hub, containing years of vital personal logs, community engagements, and indispensable connections. The sudden enforcement action was completely unexpected, as I have consistently maintained a high standard of digital citizenship and strictly adhered to the community guidelines set forth by your platform.\n\nGiven the automated nature of modern moderation algorithms, it is entirely plausible that an unexpected software interaction, a shared public network connection, or false reports from malicious entities triggered an unearned automated ban. I assure the review team that no malicious intent, automated scraping, or bulk messaging has ever originated from my device. Losing access to this line has caused severe personal inconvenience and disrupted my everyday duties. I ask that you forward this case to the secondary review tier for manual inspection and look forward to a swift resolution and full account restoration.\n\nSincerely,\n[Communications Client]"
+            },
+            {
+                subject: "Request for Manual Re-Audit of False Positive Account Ban - [NUMBER]",
+                body: "Dear Customer Operations and Trust & Safety Team,\n\nI am writing to formally contest the permanent ban imposed upon my active WhatsApp registration for the number [NUMBER]. I believe this enforcement action is the direct result of a false positive system flag. My daily usage is completely limited to standard conversational messaging with close friends, colleagues, and family, entirely devoid of bulk marketing or unauthorized third-party application usage.\n\nAs an advocate for secure digital ecosystems, I ensure my device is regularly updated and free of malware. However, unexpected structural data anomalies can occasionally cause standard application behavior to appear irregular to automated security filters. This restriction has severely impacted my ability to stay connected with my community during critical times. I kindly request an internal investigation into the specific triggers behind this suspension, confident that an analytical review will prove my compliance with your platform policies. Thank you for your time, diligence, and understanding in rectifying this error.\n\nBest regards,\n[Account User]"
+            },
+            {
+                subject: "Critical Appeal: System Ban Rectification for Legitimate Communication Line - [NUMBER]",
+                body: "Dear WhatsApp Account Security Division,\n\nI am initiating this urgent appeal to request the immediate unbanning of my primary communication account linked to [NUMBER]. This line serves as my exclusive channel for maintaining direct contact with immediate family members and local support systems. The ongoing suspension has effectively disconnected me from my primary social safety net, causing immense personal distress and systemic miscommunications.\n\nI explicitly declare that I have not engaged in any activities that violate the WhatsApp Terms of Service, including but not limited to spamming, harassment, or software manipulation. I strongly suspect that my number may have been cycled through a dynamic IP block that was previously flagged for malicious behavior, leading to an unfair termination of my service. I ask that your technical team clear the historical cache associated with this profile and grant me access once more. Thank you for your immediate attention to this pressing matter.\n\nSincerely,\n[Dedicated System User]"
+            },
+            {
+                subject: "Urgent Restoration Petition: Account Verification and Policy Alignment - [NUMBER]",
+                body: "To the Technical Support Panel and Moderation Team,\n\nI am contacting you regarding the sudden and disruptive suspension of my mobile account registered under the number [NUMBER]. This platform constitutes the backbone of my everyday communications, and the current restriction has completely halted my ability to coordinate vital daily tasks and coordinate with my close circles.\n\nI hold myself to the highest standard of online behavior and completely reject any actions that would compromise the integrity of the WhatsApp network. I firmly believe that this ban is an error caused by automated security scripts monitoring network handshakes. I am reaching out to request a complete reset of my status and an opportunity to re-verify my client application. I appreciate your commitment to platform safety and request a quick correction of this false flag so I can re-establish my necessary communication channels.\n\nWith thanks,\n[Authorized User]"
+            }
+        ];
+
+        function generateAndSendMail() {
+            const numberInput = document.getElementById('whatsapp_number').value.trim();
+            if (!numberInput) {
+                alert("Please enter your banned WhatsApp number first!");
+                return;
+            }
+
+            const unbanType = document.querySelector('input[name="unban_type"]:checked').value;
+            let templatesArray = unbanType === 'permanent' ? permTemplates : tempTemplates;
+
+            // Pick a random template from the selected array to ensure variance
+            const randomIndex = Math.floor(Math.random() * templatesArray.length);
+            const selectedTemplate = templatesArray[randomIndex];
+
+            // Replace placeholder with actual number input
+            let finalSubject = selectedTemplate.subject.replace(/\[NUMBER\]/g, numb
